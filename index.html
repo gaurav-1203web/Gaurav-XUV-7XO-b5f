@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GauDone Cars - Mahindra XUV 7XO</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;600;700;800&display=swap');
+    body { font-family: 'Plus Jakarta Sans', sans-serif; background-color: #0b0f17; color: #e2e8f0; }
+    .glass-card { background: rgba(22, 30, 46, 0.7); backdrop-filter: blur(12px); border: 1px solid rgba(255, 255, 255, 0.08); }
+    .gradient-text { background: linear-gradient(135deg, #ef4444, #f97316); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+    .gradient-btn { background: linear-gradient(135deg, #ef4444, #dc2626); transition: all 0.3s ease; }
+    .gradient-btn:hover { background: linear-gradient(135deg, #dc2626, #b91c1c); transform: translateY(-2px); }
+  </style>
+</head>
+<body class="antialiased">
+
+  <!-- NAVIGATION BAR -->
+  <nav class="fixed top-0 left-0 w-full z-50 glass-card px-6 py-4 flex justify-between items-center border-b border-gray-800">
+    <div class="flex items-center gap-2">
+      <span class="text-2xl font-black tracking-wider text-white">GAUDONE<span class="text-red-500">CARS</span></span>
+    </div>
+    <div class="hidden md:flex gap-8 font-semibold text-sm">
+      <a href="#overview" class="hover:text-red-500 transition">Overview</a>
+      <a href="#unveiling" class="hover:text-red-500 transition">Unveiling Video</a>
+      <a href="#delivery" class="hover:text-red-500 transition">Happy Deliveries</a>
+      <a href="#view360" class="hover:text-red-500 transition">360° View</a>
+      <a href="#colors" class="hover:text-red-500 transition">Colors</a>
+      <a href="#features" class="hover:text-red-500 transition">Key Features</a>
+      <a href="#gallery" class="hover:text-red-500 transition">Gallery</a>
+      <a href="#specs" class="hover:text-red-500 transition">Specs & Pricing</a>
+    </div>
+    <button class="gradient-btn text-white font-bold px-5 py-2.5 rounded-xl text-sm shadow-lg shadow-red-900/40">
+      Book Test Drive
+    </button>
+  </nav>
+
+  <!-- HERO SECTION -->
+  <section id="overview" class="pt-32 pb-20 px-6 max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+    <div>
+      <div class="inline-block px-3 py-1 bg-red-500/10 border border-red-500/30 text-red-400 rounded-full text-xs font-semibold uppercase tracking-widest mb-4">
+        Flagship SUV • Premium Experience
+      </div>
+      <h1 class="text-4xl md:text-6xl font-extrabold text-white leading-tight mb-4">
+        Mahindra <span class="gradient-text">XUV 7XO</span>
+      </h1>
+      <p class="text-gray-400 text-lg mb-8 leading-relaxed">
+        Experience intelligence, commanding presence, and luxury. Featuring Coast-to-Coast Triple Screens, Level 2 ADAS, and 540° Surround Camera.
+      </p>
+      
+      <!-- Quick Specs Cards -->
+      <div class="grid grid-cols-3 gap-4 mb-8">
+        <div class="glass-card p-4 rounded-xl text-center">
+          <p class="text-xs text-gray-400 font-semibold uppercase">Power</p>
+          <p class="text-xl font-bold text-white mt-1">200 BHP</p>
+        </div>
+        <div class="glass-card p-4 rounded-xl text-center">
+          <p class="text-xs text-gray-400 font-semibold uppercase">Torque</p>
+          <p class="text-xl font-bold text-white mt-1">450 Nm</p>
+        </div>
+        <div class="glass-card p-4 rounded-xl text-center">
+          <p class="text-xs text-gray-400 font-semibold uppercase">Starting At</p>
+          <p class="text-xl font-bold text-red-400 mt-1">₹13.99 L*</p>
+        </div>
+      </div>
+
+      <div class="flex flex-wrap gap-4">
+        <a href="#view360" class="gradient-btn text-white font-bold px-8 py-3.5 rounded-xl shadow-lg flex items-center gap-2">
+          <i class="fa-solid fa-arrows-spin"></i> Explore 360° View
+        </a>
+        <button class="glass-card text-white hover:bg-white/10 font-bold px-8 py-3.5 rounded-xl transition flex items-center gap-2">
+          <i class="fa-solid fa-download"></i> Download Brochure
+        </button>
+      </div>
+    </div>
+
+    <!-- Hero Image Showcase -->
+    <div class="relative">
+      <div class="absolute -inset-1 bg-gradient-to-r from-red-600 to-orange-600 rounded-2xl blur-2xl opacity-20"></div>
+      <div class="relative glass-card p-4 rounded-2xl">
+        <img id="heroImage" src="https://asset.autocarindia.com/static/image-galleries/images/20260106_062816_9c2d9d35.jpg" alt="Mahindra XUV 7XO Hero" class="w-full h-80 md:h-96 object-cover rounded-xl shadow-2xl transition-all duration-500" />
+      </div>
+    </div>
+  </section>
+
+  <!-- NEW SECTION: UNVEILING VIDEO -->
+  <section id="unveiling" class="py-16 px-6 max-w-7xl mx-auto">
+    <div class="text-center mb-10">
+      <div class="inline-block px-3 py-1 bg-red-500/10 border border-red-500/30 text-red-400 rounded-full text-xs font-semibold uppercase tracking-widest mb-3">
+        Grand Reveal
+      </div>
+      <h2 class="text-3xl md:text-4xl font-extrabold text-white">
+        Exclusive <span class="gradient-text">XUV 7XO Unveiling</span>
+      </h2>
+      <p class="text-gray-400 text-sm mt-2">Watch the special ceremony as the red cover comes off to reveal the Mahindra XUV 7XO!</p>
+    </div>
+
+    <div class="glass-card p-4 md:p-8 rounded-3xl max-w-4xl mx-auto border border-red-500/20 shadow-2xl">
+      <div class="relative rounded-2xl overflow-hidden bg-black aspect-video flex items-center justify-center border border-gray-800">
+        <video controls class="w-full h-full object-contain">
+          <source src="WhatsApp Video 2026-07-24 at 11.21.58 PM - ROTATE - Videobolt.net.mp4" type="video/mp4" />
+          Your browser does not support the video tag.
+        </video>
+      </div>
+      <div class="mt-4 flex justify-between items-center px-2">
+        <span class="text-xs text-gray-400 font-semibold flex items-center gap-2">
+          <i class="fa-solid fa-circle-play text-red-500"></i> Showroom Delivery Ceremony
+        </span>
+        <span class="text-xs text-red-400 font-bold uppercase tracking-wider">GauDone Cars Special</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- CUSTOMER DELIVERY FEATURE -->
+  <section id="delivery" class="py-16 px-6 max-w-7xl mx-auto">
+    <div class="glass-card rounded-3xl p-8 md:p-12 border border-red-500/20 grid grid-cols-1 md:grid-cols-2 gap-8 items-center bg-gradient-to-br from-red-950/20 to-gray-900">
+      <div class="space-y-4">
+        <div class="inline-block px-3 py-1 bg-red-500/20 text-red-400 rounded-full text-xs font-bold uppercase tracking-wider">
+          GauDone Family Showcase
+        </div>
+        <h2 class="text-3xl md:text-4xl font-extrabold text-white">
+          Welcome to the <span class="gradient-text">Mahindra Family!</span>
+        </h2>
+        <p class="text-gray-300 text-sm leading-relaxed">
+          Celebrating joyous key handover moments with our proud Mahindra XUV 7XO owners at GauDone Cars. Delivering power, luxury, and unmatched driving thrills to every driveway!
+        </p>
+        <div class="flex items-center gap-4 pt-2">
+          <div class="flex items-center gap-1 text-amber-400 text-sm">
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+          </div>
+          <span class="text-xs text-gray-400 font-semibold">100+ Happy XUV Deliveries</span>
+        </div>
+      </div>
+      
+      <!-- User Photo Showcase -->
+      <div class="relative group">
+        <div class="absolute -inset-1 bg-gradient-to-r from-red-500 to-orange-500 rounded-2xl blur opacity-30 group-hover:opacity-60 transition duration-500"></div>
+        <div class="relative overflow-hidden rounded-2xl border border-gray-700 bg-black">
+          <img src="WhatsApp Image 2026-07-24 at 11.23.42 PM.jpeg" alt="GauDone Cars XUV 7XO Delivery" class="w-full h-[450px] object-cover object-top hover:scale-105 transition duration-500" />
+          <div class="absolute bottom-0 left-0 w-full p-4 bg-gradient-to-t from-black/90 via-black/50 to-transparent text-center">
+            <p class="text-white font-bold text-sm">XUV 7XO Official Key Handover Day</p>
+            <p class="text-xs text-red-400 font-medium">GauDone Cars Experience Center</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 360 DEGREE INTERACTIVE VIEWER -->
+  <section id="view360" class="py-16 px-6 max-w-7xl mx-auto">
+    <div class="text-center mb-10">
+      <h2 class="text-3xl font-bold text-white">360° Interactive Angle Visualizer</h2>
+      <p class="text-gray-400 text-sm mt-2">Drag the slider below to rotate and inspect the real Mahindra XUV 7XO from all angles.</p>
+    </div>
+
+    <div class="glass-card p-6 md:p-10 rounded-3xl max-w-4xl mx-auto text-center border border-gray-800">
+      <div class="relative rounded-2xl overflow-hidden mb-6 bg-black/50 border border-gray-800">
+        <img id="angleImage" src="https://asset.autocarindia.com/static/image-galleries/images/20260106_062816_9c2d9d35.jpg" alt="360 Angle View" class="w-full h-72 md:h-96 object-cover" />
+        <div class="absolute top-4 left-4 bg-black/60 backdrop-blur-md text-white text-xs px-3 py-1.5 rounded-full flex items-center gap-2">
+          <i class="fa-solid fa-rotate text-red-500 animate-spin"></i>
+          <span id="angleDegree">0° Front View</span>
+        </div>
+      </div>
+
+      <!-- Slider Controls -->
+      <div class="space-y-4 max-w-xl mx-auto">
+        <input type="range" id="angleSlider" min="0" max="3" value="0" step="1" class="w-full h-2 bg-gray-700 rounded-lg appearance-none cursor-pointer accent-red-500" />
+        <div class="flex justify-between text-xs text-gray-400">
+          <span>Front (0°)</span>
+          <span>Side (90°)</span>
+          <span>Rear (180°)</span>
+          <span>Interior (360°)</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- LIVE COLOR PICKER -->
+  <section id="colors" class="py-16 px-6 max-w-7xl mx-auto">
+    <div class="text-center mb-10">
+      <h2 class="text-3xl font-bold text-white">Explore Color Options</h2>
+      <p class="text-gray-400 text-sm mt-2">Select a shade to preview your XUV 7XO in real-time.</p>
+    </div>
+
+    <div class="glass-card p-8 rounded-3xl max-w-4xl mx-auto">
+      <div class="rounded-2xl overflow-hidden mb-8 border border-gray-800">
+        <img id="colorPreview" src="https://asset.autocarindia.com/static/image-galleries/images/20260106_062816_9c2d9d35.jpg" alt="XUV 7XO Color Preview" class="w-full h-80 object-cover transition-opacity duration-300" />
+      </div>
+
+      <div class="text-center mb-4">
+        <p class="text-gray-400 text-xs uppercase tracking-wider">Selected Color</p>
+        <h3 id="colorName" class="text-xl font-bold text-white">Stealth Black</h3>
+      </div>
+
+      <!-- Color Swatches -->
+      <div class="flex justify-center gap-4 flex-wrap">
+        <button onclick="changeColor('Stealth Black', 'https://asset.autocarindia.com/static/image-galleries/images/20260106_062816_9c2d9d35.jpg')" class="w-12 h-12 rounded-full border-2 border-white/80 bg-black shadow-lg focus:outline-none transition-transform hover:scale-110" title="Stealth Black"></button>
+        <button onclick="changeColor('Ruby Red', 'https://img.gaadicdn.com/images/carexteriorimages/930x620/Mahindra/XUV-7XO/12666/1767627058064/front-left-side-47.jpg')" class="w-12 h-12 rounded-full border-2 border-gray-600 bg-red-900 shadow-lg focus:outline-none transition-transform hover:scale-110" title="Ruby Red"></button>
+        <button onclick="changeColor('Everest White', 'https://imgd.aeplcdn.com/664x374/n/cw/ec/205104/xuv-7xo-exterior-left-side-view-27.jpeg?isig=0&q=80')" class="w-12 h-12 rounded-full border-2 border-gray-600 bg-white shadow-lg focus:outline-none transition-transform hover:scale-110" title="Everest White"></button>
+      </div>
+    </div>
+  </section>
+
+  <!-- KEY FEATURES HIGHLIGHTS -->
+  <section id="features" class="py-16 px-6 max-w-7xl mx-auto">
+    <div class="text-center mb-12">
+      <h2 class="text-3xl font-bold text-white">Loaded With Next-Gen Tech</h2>
+      <p class="text-gray-400 text-sm mt-2">Everything you need for a futuristic, safe, and comfortable ride.</p>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+      <div class="glass-card p-6 rounded-2xl hover:border-red-500/50 transition">
+        <div class="w-12 h-12 bg-red-500/10 text-red-500 rounded-xl flex items-center justify-center text-xl mb-4">
+          <i class="fa-solid fa-desktop"></i>
+        </div>
+        <h3 class="text-lg font-bold text-white mb-2">Triple 12.3" Screens</h3>
+        <p class="text-gray-400 text-sm">Coast-to-coast uninterrupted infotainment screen powered by AdrenoX with AI assistant support.</p>
+      </div>
+
+      <div class="glass-card p-6 rounded-2xl hover:border-red-500/50 transition">
+        <div class="w-12 h-12 bg-red-500/10 text-red-500 rounded-xl flex items-center justify-center text-xl mb-4">
+          <i class="fa-solid fa-video"></i>
+        </div>
+        <h3 class="text-lg font-bold text-white mb-2">540° Surround View</h3>
+        <p class="text-gray-400 text-sm">Full 360-degree camera system paired with a virtual under-car view for total parking and trail confidence.</p>
+      </div>
+
+      <div class="glass-card p-6 rounded-2xl hover:border-red-500/50 transition">
+        <div class="w-12 h-12 bg-red-500/10 text-red-500 rounded-xl flex items-center justify-center text-xl mb-4">
+          <i class="fa-solid fa-shield-halved"></i>
+        </div>
+        <h3 class="text-lg font-bold text-white mb-2">Level 2 ADAS Suite</h3>
+        <p class="text-gray-400 text-sm">Adaptive Cruise Control, Automatic Emergency Braking, Lane Keep Assist, and Blind-Spot Monitoring.</p>
+      </div>
+
+      <div class="glass-card p-6 rounded-2xl hover:border-red-500/50 transition">
+        <div class="w-12 h-12 bg-red-500/10 text-red-500 rounded-xl flex items-center justify-center text-xl mb-4">
+          <i class="fa-solid fa-music"></i>
+        </div>
+        <h3 class="text-lg font-bold text-white mb-2">16-Speaker Audio</h3>
+        <p class="text-gray-400 text-sm">Immersive Harman Kardon sound system with Dolby Atmos tuning and 3D audio surround channels.</p>
+      </div>
+
+      <div class="glass-card p-6 rounded-2xl hover:border-red-500/50 transition">
+        <div class="w-12 h-12 bg-red-500/10 text-red-500 rounded-xl flex items-center justify-center text-xl mb-4">
+          <i class="fa-solid fa-sun"></i>
+        </div>
+        <h3 class="text-lg font-bold text-white mb-2">Skyroof Panoramic Roof</h3>
+        <p class="text-gray-400 text-sm">Best-in-class expansive dual-pane panoramic sunroof bringing natural light into every row.</p>
+      </div>
+
+      <div class="glass-card p-6 rounded-2xl hover:border-red-500/50 transition">
+        <div class="w-12 h-12 bg-red-500/10 text-red-500 rounded-xl flex items-center justify-center text-xl mb-4">
+          <i class="fa-solid fa-snowflake"></i>
+        </div>
+        <h3 class="text-lg font-bold text-white mb-2">Ventilated Seats</h3>
+        <p class="text-gray-400 text-sm">First and second-row cooled seat option with memory adjustment and welcome retract functions.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- HD MEDIA GALLERY -->
+  <section id="gallery" class="py-16 px-6 max-w-7xl mx-auto">
+    <div class="text-center mb-10">
+      <h2 class="text-3xl font-bold text-white">XUV 7XO HD Media Gallery</h2>
+      <p class="text-gray-400 text-sm mt-2">Take a closer look at interior craftsmanship, exterior styling, and real customer moments.</p>
+    </div>
+
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+      <!-- Included User Photo in Gallery -->
+      <div class="overflow-hidden rounded-2xl glass-card group border border-red-500/30">
+        <img src="WhatsApp Image 2026-07-24 at 11.23.42 PM.jpeg" alt="Delivery Celebration" class="w-full h-72 object-cover object-top group-hover:scale-105 transition duration-500" />
+        <p class="p-3 text-xs font-semibold text-red-400 bg-gray-900/90 text-center">GauDone Customer Handover Moment</p>
+      </div>
+
+      <div class="overflow-hidden rounded-2xl glass-card group">
+        <img src="https://asset.autocarindia.com/static/image-galleries/images/20260106_062816_9c2d9d35.jpg" alt="Front Profile" class="w-full h-72 object-cover group-hover:scale-105 transition duration-500" />
+        <p class="p-3 text-xs font-semibold text-gray-300 bg-gray-900/80 text-center">Front Grille & LED DRL Signature</p>
+      </div>
+      
+      <div class="overflow-hidden rounded-2xl glass-card group">
+        <img src="https://img.gaadicdn.com/images/carexteriorimages/930x620/Mahindra/XUV-7XO/12666/1767627058064/front-left-side-47.jpg" alt="Side Stance" class="w-full h-72 object-cover group-hover:scale-105 transition duration-500" />
+        <p class="p-3 text-xs font-semibold text-gray-300 bg-gray-900/80 text-center">Dynamic Front Three-Quarter Stance</p>
+      </div>
+
+      <div class="overflow-hidden rounded-2xl glass-card group">
+        <img src="https://imgd.aeplcdn.com/664x374/n/cw/ec/205104/xuv-7xo-exterior-left-side-view-27.jpeg?isig=0&q=80" alt="Side Profile" class="w-full h-72 object-cover group-hover:scale-105 transition duration-500" />
+        <p class="p-3 text-xs font-semibold text-gray-300 bg-gray-900/80 text-center">Side Profile & Aerodynamic Silhouette</p>
+      </div>
+
+      <div class="overflow-hidden rounded-2xl glass-card group">
+        <img src="https://asset.autocarindia.com/static/image-galleries/images/20260106_062816_9c2d9d35.jpg" alt="Bold Stance" class="w-full h-72 object-cover group-hover:scale-105 transition duration-500" />
+        <p class="p-3 text-xs font-semibold text-gray-300 bg-gray-900/80 text-center">Rear & Wheel Arch Definition</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- SPECS & PRICING TABLE -->
+  <section id="specs" class="py-16 px-6 max-w-7xl mx-auto">
+    <div class="text-center mb-10">
+      <h2 class="text-3xl font-bold text-white">Variants & Engine Options</h2>
+      <p class="text-gray-400 text-sm mt-2">Compare prices and trim levels to find your perfect fit.</p>
+    </div>
+
+    <div class="glass-card rounded-2xl overflow-x-auto border border-gray-800">
+      <table class="w-full text-left border-collapse">
+        <thead>
+          <tr class="border-b border-gray-800 bg-white/5 text-gray-300 text-xs uppercase font-semibold">
+            <th class="p-4">Variant</th>
+            <th class="p-4">Engine / Transmission</th>
+            <th class="p-4">Key Features</th>
+            <th class="p-4">Ex-Showroom Price</th>
+          </tr>
+        </thead>
+        <tbody class="divide-y divide-gray-800/60 text-sm">
+          <tr class="hover:bg-white/5 transition">
+            <td class="p-4 font-bold text-white">XUV 7XO AX</td>
+            <td class="p-4 text-gray-400">2.0L Petrol / 2.2L Diesel (6-MT)</td>
+            <td class="p-4 text-gray-400">Triple 12.3" Screens, 6 Airbags, LED DRLs</td>
+            <td class="p-4 font-bold text-red-400">₹13.99 Lakh</td>
+          </tr>
+          <tr class="hover:bg-white/5 transition">
+            <td class="p-4 font-bold text-white">XUV 7XO AX3</td>
+            <td class="p-4 text-gray-400">2.0L Petrol / 2.2L Diesel (MT/AT)</td>
+            <td class="p-4 text-gray-400">Rear Camera, Auto-folding ORVMs, Rear Wiper</td>
+            <td class="p-4 font-bold text-red-400">₹16.29 Lakh</td>
+          </tr>
+          <tr class="hover:bg-white/5 transition">
+            <td class="p-4 font-bold text-white">XUV 7XO AX5</td>
+            <td class="p-4 text-gray-400">2.0L Petrol / 2.2L Diesel (MT/AT)</td>
+            <td class="p-4 text-gray-400">Skyroof Panoramic Sunroof, 17" Alloy Wheels</td>
+            <td class="p-4 font-bold text-red-400">₹17.79 Lakh</td>
+          </tr>
+          <tr class="hover:bg-white/5 transition">
+            <td class="p-4 font-bold text-white">XUV 7XO AX7</td>
+            <td class="p-4 text-gray-400">2.0L Petrol / 2.2L Diesel (MT/AT)</td>
+            <td class="p-4 text-gray-400">540° Camera, 18" Diamond Cut Alloys, Dual-Zone AC</td>
+            <td class="p-4 font-bold text-red-400">₹18.63 Lakh</td>
+          </tr>
+          <tr class="hover:bg-white/5 transition">
+            <td class="p-4 font-bold text-white">XUV 7XO AX7L / AWD</td>
+            <td class="p-4 text-gray-400">2.2L Diesel 6-AT (AWD Optional)</td>
+            <td class="p-4 text-gray-400">Level 2 ADAS, 16-Speaker Harman Kardon, Ventilated Seats</td>
+            <td class="p-4 font-bold text-red-400">₹24.99 Lakh</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="border-t border-gray-800 bg-gray-950 py-10 px-6 mt-16 text-center text-gray-500 text-sm">
+    <p class="font-bold text-gray-300 text-lg mb-2">GauDone<span class="text-red-500">Cars</span></p>
+    <p>© GauDone Cars. All Rights Reserved. Featuring Mahindra XUV 7XO photos, unveiling videos, and customer delivery stories.</p>
+  </footer>
+
+  <!-- INTERACTIVE JS LOGIC -->
+  <script>
+    // Real XUV 7XO Angle Images Array
+    const angleImages = [
+      "https://asset.autocarindia.com/static/image-galleries/images/20260106_062816_9c2d9d35.jpg", // Front (0°)
+      "https://img.gaadicdn.com/images/carexteriorimages/930x620/Mahindra/XUV-7XO/12666/1767627058064/front-left-side-47.jpg", // Three-quarter (90°)
+      "https://imgd.aeplcdn.com/664x374/n/cw/ec/205104/xuv-7xo-exterior-left-side-view-27.jpeg?isig=0&q=80", // Side (180°)
+      "https://asset.autocarindia.com/static/image-galleries/images/20260106_062816_9c2d9d35.jpg"  // Exterior Detail (360°)
+    ];
+
+    const angleLabels = ["0° Front View", "90° Dynamic Stance", "180° Side View", "360° Detailed Finish"];
+
+    const angleSlider = document.getElementById("angleSlider");
+    const angleImage = document.getElementById("angleImage");
+    const angleDegree = document.getElementById("angleDegree");
+
+    angleSlider.addEventListener("input", (e) => {
+      const idx = e.target.value;
+      angleImage.src = angleImages[idx];
+      angleDegree.innerText = angleLabels[idx];
+    });
+
+    // Color Picker Function
+    function changeColor(name, imgUrl) {
+      document.getElementById("colorName").innerText = name;
+      document.getElementById("colorPreview").src = imgUrl;
+      document.getElementById("heroImage").src = imgUrl;
+    }
+  </script>
+</body>
+</html>
